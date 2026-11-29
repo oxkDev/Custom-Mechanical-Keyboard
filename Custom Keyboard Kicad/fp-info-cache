@@ -1,4 +1,4 @@
-27483101032866897
+27502913182328062
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -32074,6 +32074,13 @@ Through hole pin header THT 1x02 1.00mm single row
 2
 2
 Connector_PinHeader_1.00mm
+PinHeader_1x02_P1.00mm_Vertical_SMD_Aligned
+surface-mounted straight pin header, 1x02, 1.00mm pitch, single row, style 1 (pin 1 left)
+Surface mounted pin header SMD 1x02 1.00mm single row style1 pin1 left
+0
+2
+2
+Connector_PinHeader_1.00mm
 PinHeader_1x02_P1.00mm_Vertical_SMD_Pin1Left
 surface-mounted straight pin header, 1x02, 1.00mm pitch, single row, style 1 (pin 1 left)
 Surface mounted pin header SMD 1x02 1.00mm single row style1 pin1 left
@@ -38076,6 +38083,13 @@ Connector_PinHeader_2.54mm
 PinHeader_1x08_P2.54mm_Vertical
 Through hole straight pin header, 1x08, 2.54mm pitch, single row
 Through hole pin header THT 1x08 2.54mm single row
+0
+8
+8
+Connector_PinHeader_2.54mm
+PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Aligned
+surface-mounted straight pin header, 1x08, 2.54mm pitch, single row, style 1 (pin 1 left)
+Surface mounted pin header SMD 1x08 2.54mm single row style1 pin1 left
 0
 8
 8
@@ -69558,6 +69572,13 @@ switch
 0
 2
 2
+Key_Switches_Low_Profile
+Untitled
+
+
+0
+0
+0
 Key_Switches_MX
 Kailh_socket_MX
 MX-style keyswitch with Kailh socket mount
@@ -70147,6 +70168,13 @@ SMT, 1608, 0603
 2
 2
 Keyboard_Parts_Footprint
+RotaryEncoder_Alps_EC12E-Switch_Vertical_H20mm_MillMax_Pinholes
+Alps rotary encoder, EC12E... with switch, vertical shaft, http://www.alps.com/prod/info/E/HTML/Encoder/Incremental/EC12E/EC12E1240405.html & http://cdn-reichelt.de/documents/datenblatt/F100/402097STEC12E08.PDF
+rotary encoder
+0
+7
+6
+Keyboard_Parts_Footprint
 SLP3-200-100-F
 
 
@@ -70293,6 +70321,20 @@ USB miniB hirose new
 0
 7
 6
+Keyboard_Parts_Footprint
+Untitled
+
+
+0
+0
+0
+Keyboard_Parts_Footprint
+Untitled_1
+
+
+0
+0
+0
 Keyboard_Parts_Footprint
 WT12_bluegiga
 
@@ -75886,6 +75928,13 @@ Hi-Tek hitek space invader switch keyboard 725
 0
 4
 2
+PCM_marbastlib-hitek
+Untitled
+
+
+0
+0
+0
 PCM_marbastlib-mx
 LED_MX_3mm
 Add-on for regular MX-footprints with 3mm LED
@@ -98139,6 +98188,13 @@ WiFi IEEE802.11 b/g/n
 0
 44
 44
+RT9080-33GJ5
+SOT94P280X100-5N
+<b>TSOT23-5</b><br>
+
+0
+5
+5
 Relay_SMD
 Relay_2P2T_10x6mm_TE_IMxxG
 Signal Relay, 10x6mm, 2 Form C, Gull Wings, https://www.te.com/commerce/DocumentDelivery/DDEController?Action=showdoc&DocId=Data+Sheet%7F108-98001%7FZ.1%7Fpdf%7FEnglish%7FENG_DS_108-98001_Z.1.pdf
@@ -102563,6 +102619,13 @@ Logo WEEE
 0
 0
 0
+TPS61023DRLR
+SOT563-ORI
+
+
+0
+6
+6
 TerminalBlock
 TerminalBlock_Altech_AK300-2_P5.00mm
 Altech AK300 terminal block, pitch 5.0mm, 45 degree angled, see http://www.mouser.com/ds/2/16/PCBMETRC-24178.pdf
@@ -109613,9 +109676,23 @@ Varistor VF
 2
 2
 Weact_Blackpill_STM32F411CEU6
+LCD_2.25__76x284_TFT_Display_ST7789
+
+
+0
+8
+8
+Weact_Blackpill_STM32F411CEU6
 STM32F4x1CxU6 WeActStudio
 
 
 0
 44
 44
+XEL4030-102MEC
+IND_XEL4030-102MEC
+
+
+0
+2
+2

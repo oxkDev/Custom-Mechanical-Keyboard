@@ -4,4 +4,7 @@
   (lib (name "keyboard_parts")(type "Legacy")(uri "${KIPRJMOD}/Keyboard_Parts/Keyboard_Parts_Sch/keyboard_parts.lib")(options "")(descr ""))
   (lib (name "mkl27z256vfm4")(type "Legacy")(uri "${KIPRJMOD}/Keyboard_Parts/Keyboard_Parts_Sch/mkl27z256vfm4.lib")(options "")(descr ""))
   (lib (name "LED_SMD")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/LED_SMD.kicad_sym")(options "")(descr ""))
+  (lib (name "RT9080-33GJ5")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/RT9080-33GJ5.pretty/RT9080-33GJ5.kicad_sym")(options "")(descr ""))
+  (lib (name "TPS61023DRLR")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/TPS61023DRLR.pretty/TPS61023DRLR.kicad_sym")(options "")(descr ""))
+  (lib (name "XEL4030-102MEC")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/XEL4030-102MEC.pretty/XEL4030-102MEC.kicad_sym")(options "")(descr ""))
 )

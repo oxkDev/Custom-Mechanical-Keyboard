@@ -65,7 +65,7 @@
 		)
 		(symbol "Weact_Blackpill_STM32F411CEU6_1_1"
 			(text "Weact_Blackpill_STM32F411CEU6"
-				(at -2.286 28.448 0)
+				(at 0 28.194 0)
 				(effects
 					(font
 						(size 1.27 1.27)
