@@ -1,4 +1,4 @@
-27502913182328062
+27510098927103931
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -32075,6 +32075,13 @@ Through hole pin header THT 1x02 1.00mm single row
 2
 Connector_PinHeader_1.00mm
 PinHeader_1x02_P1.00mm_Vertical_SMD_Aligned
+surface-mounted straight pin header, 1x02, 1.00mm pitch, single row, style 1 (pin 1 left)
+Surface mounted pin header SMD 1x02 1.00mm single row style1 pin1 left
+0
+2
+2
+Connector_PinHeader_1.00mm
+PinHeader_1x02_P1.00mm_Vertical_SMD_Aligned_Wide
 surface-mounted straight pin header, 1x02, 1.00mm pitch, single row, style 1 (pin 1 left)
 Surface mounted pin header SMD 1x02 1.00mm single row style1 pin1 left
 0
@@ -74444,6 +74451,27 @@ net tie
 0
 4
 4
+NoLogoTech_Super-NRF52940
+NoLogoTech_Super-NRF52840
+
+
+0
+43
+29
+NoLogoTech_Super-NRF52940
+NoLogoTech_Super-NRF52840 (SMT)
+
+
+0
+29
+29
+NoLogoTech_Super-NRF52940
+NoLogoTech_Super-NRF52840 (THT)
+
+
+0
+29
+29
 OptoDevice
 ADNS-9800
 Laser Gaming Sensor ADNS-9800

@@ -7,4 +7,5 @@
   (lib (name "RT9080-33GJ5")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/RT9080-33GJ5.pretty/RT9080-33GJ5.kicad_sym")(options "")(descr ""))
   (lib (name "TPS61023DRLR")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/TPS61023DRLR.pretty/TPS61023DRLR.kicad_sym")(options "")(descr ""))
   (lib (name "XEL4030-102MEC")(type "KiCad")(uri "${KIPRJMOD}/Keyboard_Parts/XEL4030-102MEC.pretty/XEL4030-102MEC.kicad_sym")(options "")(descr ""))
+  (lib (name "NoLogoTech_Super-NRF52940")(type "KiCad")(uri "${KIPRJMOD}/NoLogoTech_Super-NRF52840/NoLogoTech_Super-NRF52940.kicad_sym")(options "")(descr ""))
 )
