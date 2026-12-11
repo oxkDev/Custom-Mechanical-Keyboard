@@ -1,4 +1,4 @@
-27510098927103931
+27513732613194378
 Audio_Module
 Reverb_BTDR-1H
 Digital Reverberation Unit, http://www.belton.co.kr/inc/downfile.php?seq=17&file=pdf (footprint from http://www.uk-electronic.de/PDF/BTDR-1.pdf)
@@ -38115,6 +38115,13 @@ Surface mounted pin header SMD 1x08 2.54mm single row style2 pin1 right
 8
 8
 Connector_PinHeader_2.54mm
+PinHeader_1x08_P2.54mm_Vertical_SMD_Pin1Right_Narrowed
+surface-mounted straight pin header, 1x08, 2.54mm pitch, single row, style 2 (pin 1 right)
+Surface mounted pin header SMD 1x08 2.54mm single row style2 pin1 right
+0
+8
+8
+Connector_PinHeader_2.54mm
 PinHeader_1x09_P2.54mm_Horizontal
 Through hole angled pin header, 1x09, 2.54mm pitch, 6mm pin length, single row
 Through hole angled pin header THT 1x09 2.54mm single row
@@ -74471,7 +74478,7 @@ NoLogoTech_Super-NRF52840 (THT)
 
 0
 29
-29
+15
 OptoDevice
 ADNS-9800
 Laser Gaming Sensor ADNS-9800
@@ -102654,6 +102661,13 @@ SOT563-ORI
 0
 6
 6
+TYPE-C_16PIN_2MD__073
+SHOUHAN_TYPE-C_16PIN_2MD__073_
+
+
+0
+16
+16
 TerminalBlock
 TerminalBlock_Altech_AK300-2_P5.00mm
 Altech AK300 terminal block, pitch 5.0mm, 45 degree angled, see http://www.mouser.com/ds/2/16/PCBMETRC-24178.pdf

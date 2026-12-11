@@ -1,22 +1,225 @@
-
-(footprint SOT563-ORI (layer F.Cu) (tedit 6B0A7F7E)
-  (descr "")
-  (attr smd)
-  (fp_text reference REF** (at 0.0 -1.95 0) (layer F.SilkS)
-    (effects (font (size 0.866141732283 0.866141732283) (thickness 0.15)))
-  )
-  (fp_text value "SOT563-ORI" (at 0 0) (layer F.Fab)
-    (effects (font (size 0.787401574803 0.787401574803) (thickness 0.15)))
-  )
-  (pad 6 smd rect (at -0.5 -0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 5 smd rect (at 0.0 -0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 4 smd rect (at 0.5 -0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 3 smd rect (at 0.5 0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 2 smd rect (at 0.0 0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (pad 1 smd rect (at -0.5 0.75) (size 0.3 0.7) (layers F.Cu F.Mask F.Paste) (solder_mask_margin 0.102))
-  (fp_line (start -0.8 -0.6) (end 0.8 -0.6) (layer F.Fab) (width 0.127))
-  (fp_line (start 0.8 -0.6) (end 0.8 0.6) (layer F.Fab) (width 0.127))
-  (fp_line (start 0.8 0.6) (end -0.8 0.6) (layer F.Fab) (width 0.127))
-  (fp_line (start -0.8 0.6) (end -0.8 -0.6) (layer F.Fab) (width 0.127))
-  (fp_circle (center -0.6 0.2) (end -0.5 0.2) (layer F.SilkS) (width 0.3))
+(footprint "SOT563-ORI"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "U5"
+		(at 0 2.5 270)
+		(layer "F.SilkS")
+		(uuid "8fb79eb9-91e9-4023-b95a-3986bf21b789")
+		(effects
+			(font
+				(size 0.866142 0.866142)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "TPS61023DRLR"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "daba0a67-a85b-468c-a7ed-994de38bf47b")
+		(effects
+			(font
+				(size 0.787402 0.787402)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f01139ec-240f-4fff-9125-c9856155a8e2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "84e3c1e1-0fe8-4bed-9957-a91efd8b209a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DATASHEET_URL" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f17d782f-534a-45d3-9a09-bb4bd6a26a5e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "DESCRIPTION" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d49167a0-645f-4b83-9769-1c4a5dc75d8b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MANUFACTURER" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5b93f4d1-74a6-4f89-835c-28b220c83a04")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "MPN" "TPS61023DRLR"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa62c2d2-e423-4412-82c2-527f263fe89d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Package" "SOT-5X3-6 Texas Instruments"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fa4f8297-db6a-41e3-a5c5-353d239a8aa5")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "SOURCE_URL" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cf9acc39-790b-4dfb-a18c-1f9ab4f929ce")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_circle
+		(center -0.5 1.45)
+		(end -0.45 1.45)
+		(stroke
+			(width 0.3)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "da6724cc-1389-4920-8a77-ed5bd740b66a")
+	)
+	(fp_line
+		(start -0.8 -0.6)
+		(end 0.8 -0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "babcbe40-8fbd-4d10-9d47-07da3b723ec2")
+	)
+	(fp_line
+		(start -0.8 0.6)
+		(end -0.8 -0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2046c130-2ac7-48a2-af34-4967d7622011")
+	)
+	(fp_line
+		(start 0.8 -0.6)
+		(end 0.8 0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "aac3e94b-6310-4b89-b304-33bca907a2f7")
+	)
+	(fp_line
+		(start 0.8 0.6)
+		(end -0.8 0.6)
+		(stroke
+			(width 0.127)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "58596d1e-79e0-469a-b4c5-4717f1d2b906")
+	)
+	(pad "1" smd rect
+		(at -0.5 0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "a4a70de4-b813-4f02-98d6-fa1e19d2e85b")
+	)
+	(pad "2" smd rect
+		(at 0 0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "1a54c121-08e9-49bf-bc69-7b509d36b714")
+	)
+	(pad "3" smd rect
+		(at 0.5 0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "31bde7b3-5375-43b1-9f12-8188337ddd68")
+	)
+	(pad "4" smd rect
+		(at 0.5 -0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "17c957dc-e39d-49ef-9b1c-280ed8b0ca8d")
+	)
+	(pad "5" smd rect
+		(at 0 -0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "5792a520-5002-4b16-b2b1-38996ccfbdfc")
+	)
+	(pad "6" smd rect
+		(at -0.5 -0.75)
+		(size 0.28 0.7)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.102)
+		(uuid "679e3f97-562a-4b08-95bb-facf537cdf07")
+	)
+	(embedded_fonts no)
 )
